@@ -41,7 +41,8 @@ Replace the files in `images/`, keeping exactly the same names. Photos are cropp
 | File | Shape | Size |
 |---|---|---|
 | `hero.jpg` | portrait, subject in the centre (wide screens show only a horizontal band) | 1440 × 1784 |
-| `terrasse.jpg` | portrait 4:5 | 1200 × 1500 |
+| `terrasse.jpg` | portrait 4:5 | 1080 × 1350 |
+| `partage.jpg` | landscape, shown when the link is shared in a message | 1200 × 630 |
 | `salle.jpg`, `plat-1.jpg`, `plat-3.jpg`, `chef.jpg` | portrait 4:5 | 1000 × 1250 |
 | `plat-2.jpg` | portrait 4:5, cropped to 4:3 on phones | 1200 × 1500 |
 | `facade.jpg` | landscape 4:3 | 1080 × 810 |
@@ -69,7 +70,7 @@ Search for `DEMO` in `index.html`. Each comment marks the single line below it t
 3. "Nom du chef à confirmer"
 4. "Horaires à confirmer"
 
-Then complete the mentions légales, in `index.html` (French) and `script.js` (English).
+Then update the `og:` lines (title, description and the two addresses), and complete the mentions légales, in `index.html` (French) and `script.js` (English).
 
 Once the hours are confirmed, add them to the structured data in `index.html`, after `"telephone"`:
 
