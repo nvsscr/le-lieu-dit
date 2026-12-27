@@ -1,0 +1,49 @@
+{
+  "exemple": false,
+
+  "formule": {
+    "supplement_soir": "3 €",
+
+    "entrees": {
+      "prix": "5 €",
+      "plats": [
+        { "fr": "Cheesecake au saumon fumé", "en": "Smoked salmon cheesecake", "fr_detail": "sablé au parmesan et citron, cream cheese à l’aneth", "en_detail": "Parmesan and lemon shortbread, dill cream cheese" },
+        { "fr": "Diot et cancoillotte à l’ail", "en": "Diot sausage with garlic cancoillotte cheese", "fr_detail": "oignons grelots caramélisés et nuage de cancoillotte", "en_detail": "caramelised pearl onions, light cancoillotte foam" },
+        { "fr": "Boudin blanc de volaille truffé", "en": "Truffled white poultry sausage", "fr_detail": "crème de balsamique et huile de truffe", "en_detail": "balsamic cream and truffle oil" }
+      ]
+    },
+
+    "plats": {
+      "prix": "19 €",
+      "plats": [
+        { "fr": "Onglet de bœuf Angus", "en": "Angus hanger steak", "fr_detail": "aligot, jus de bœuf et poivre fumé", "en_detail": "aligot (cheesy mashed potato), beef jus and smoked pepper" },
+        { "fr": "Sauté de pintade aux morilles", "en": "Sautéed guinea fowl with morels", "fr_detail": "risotto, crémeux au parmesan", "en_detail": "risotto, Parmesan cream" },
+        { "fr": "Wok de gambas au gingembre et lait de coco", "en": "Prawn wok with ginger and coconut milk", "fr_detail": "bisque de gambas, julienne de légumes et linguine", "en_detail": "prawn bisque, julienned vegetables and linguine" }
+      ]
+    },
+
+    "desserts": {
+      "prix": "5 €",
+      "plats": [
+        { "fr": "Tiramisu", "en": "Tiramisu", "fr_detail": "marrons, Baileys et chocolat", "en_detail": "chestnut, Baileys and chocolate" },
+        { "fr": "Bûche pâtissière", "en": "Yule log", "fr_detail": "au caramel au beurre salé", "en_detail": "with salted butter caramel" },
+        { "fr": "Trio gourmand", "en": "Dessert trio", "fr_detail": "sélection du chef", "en_detail": "chef’s selection" }
+      ]
+    }
+  },
+
+  "suggestions": {
+    "entrees": [
+      { "fr": "Terrine de foie gras truffé et pain d’épices", "en": "Truffled foie gras terrine with gingerbread", "fr_detail": "poire en texture", "en_detail": "pear in different textures", "prix": "17 €" },
+      { "fr": "Raviole de homard et poireaux fondants", "en": "Lobster ravioli with melting leeks", "fr_detail": "bisque légère au homard et à l’huile de ciboulette", "en_detail": "light lobster bisque with chive oil", "prix": "18 €" }
+    ],
+    "plats": [
+      { "fr": "Ballottine de chapon farcie au foie gras", "en": "Capon ballotine stuffed with foie gras", "fr_detail": "marrons, pommes dauphine et carotte glacée", "en_detail": "chestnuts, pommes dauphine and glazed carrot", "prix": "26 €" },
+      { "fr": "Filet de turbot", "en": "Turbot fillet", "fr_detail": "fumet de poisson aux morilles et mousseline de chou-fleur", "en_detail": "fish fumet with morels, cauliflower mousseline", "prix": "28 €" }
+    ],
+    "desserts": [
+      { "fr": "Nougat glacé au chocolat noir Valrhona", "en": "Iced nougat with Valrhona dark chocolate", "fr_detail": "noisettes caramélisées", "en_detail": "caramelised hazelnuts", "prix": "12 €" },
+      { "fr": "Tarte à l’orange sanguine", "en": "Blood orange tart", "fr_detail": "façon tarte meringuée", "en_detail": "meringue-style", "prix": "12 €" }
+    ]
+  }
+}

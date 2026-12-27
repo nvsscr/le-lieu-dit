@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Le Lieu Dit, restaurant bistronomique à Dijon</title>
+  <meta name="description" content="Restaurant bistronomique à Dijon, dans une demeure du début du XXe siècle avec terrasse arborée. Produits locaux et de saison. 5 rue Parmentier, 06 70 21 44 32.">
+  <!-- DEMO : supprimer cette ligne à la mise en ligne officielle -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14201b">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/rosarivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/ysabeau-office-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <!-- Le nom du chef et les horaires n'y figurent pas : à ajouter une fois confirmés (voir README). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Le Lieu Dit",
+    "servesCuisine": "Bistronomique",
+    "telephone": "+33670214432",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5 rue Parmentier",
+      "postalCode": "21000",
+      "addressLocality": "Dijon",
+      "addressCountry": "FR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenu" data-i18n="skip">Aller au contenu</a>
+
+  <!-- DEMO : supprimer cette ligne à la mise en ligne officielle -->
+  <p class="demo-bandeau" data-i18n="demo">Maquette de démonstration, site non officiel</p>
+
+  <header class="tete">
+    <p class="tete-lieu">Dijon</p>
+    <nav class="tete-nav" aria-label="Sections" data-i18n-attr="aria-label:navLabel">
+      <a href="#lieu" data-i18n="navLieu">Le lieu</a>
+      <a href="#carte" data-i18n="navCarte">La carte</a>
+      <a href="#cuisine" data-i18n="navCuisine">La cuisine</a>
+      <a href="#infos" data-i18n="navInfos">Horaires et accès</a>
+    </nav>
+    <div class="langues" role="group" aria-label="Langue" data-i18n-attr="aria-label:langLabel">
+      <button type="button" data-lang="fr" lang="fr" aria-label="FR, français" aria-pressed="true">FR</button>
+      <button type="button" data-lang="en" lang="en" aria-label="EN, English" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="nom">
+      <img class="hero-img" src="images/hero.jpg" width="1440" height="1784" fetchpriority="high"
+           alt="La salle vue entre deux grands rideaux, ses portes ouvertes sur la terrasse" data-i18n-attr="alt:altHero">
+      <div class="hero-texte">
+        <h1 id="nom"><span>Le Lieu</span> <span>Dit</span></h1>
+        <div class="hero-bas">
+          <p data-i18n="accroche">Une table bistronomique dans une demeure dijonnaise, côté jardin.</p>
+          <div class="actions">
+            <a class="btn btn-plein" href="tel:+33670214432"><span data-i18n="reserver">Réserver</span><span class="btn-tel">06 70 21 44 32</span></a>
+            <a class="btn btn-ligne" href="#carte" data-i18n="voirCarte">Voir la carte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lieu" id="lieu" aria-labelledby="t-lieu">
+      <svg class="cadastre" viewBox="0 0 1440 1100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1.2">
+          <path pathLength="1" d="M-20 210 L330 150 L610 236 L980 120 L1460 190"/>
+          <path pathLength="1" d="M330 150 L286 -20 M610 236 L668 -20 M980 120 L940 -20"/>
+          <path pathLength="1" d="M330 150 L392 520 L-20 612"/>
+          <path pathLength="1" d="M392 520 L700 470 L610 236 M700 470 L1064 540 L980 120"/>
+          <path pathLength="1" d="M1064 540 L1460 470 M1064 540 L1110 860 L1460 930"/>
+          <path pathLength="1" d="M392 520 L450 905 L-20 980 M450 905 L766 846 L700 470"/>
+          <path pathLength="1" d="M766 846 L1110 860 L1080 1120 M766 846 L800 1120 M450 905 L476 1120"/>
+        </g>
+      </svg>
+      <div class="lieu-grille">
+        <div class="lieu-titre">
+          <h2 id="t-lieu" data-i18n="lieuTitre">Derrière la façade, un&nbsp;jardin</h2>
+          <p class="definition" data-i18n="definition"><b>lieu-dit</b> <i>n. m.</i> Petit endroit de la carte que l’on connaît par son nom plutôt que par son adresse.</p>
+        </div>
+        <figure class="parcelle p-terrasse">
+          <img src="images/terrasse.jpg" width="1200" height="1500" loading="lazy" alt="La terrasse sous un grand arbre, devant la façade en pierre" data-i18n-attr="alt:altTerrasse">
+        </figure>
+        <div class="lieu-texte">
+          <p data-i18n="lieu1">La demeure date du début du XX<sup>e</sup>&nbsp;siècle. Aux beaux jours, on s’installe dehors, sur la terrasse, entouré d’arbres et de feuillages.</p>
+          <p data-i18n="lieu2">Le reste de l’année, c’est la salle qui prend le relais, avec son atmosphère chaleureuse.</p>
+        </div>
+        <figure class="parcelle p-salle">
+          <img src="images/salle.jpg" width="1000" height="1250" loading="lazy" alt="Table ronde dressée devant la cheminée, dans la salle aux boiseries claires" data-i18n-attr="alt:altSalle">
+        </figure>
+      </div>
+    </section>
+
+    <section class="carte pente" id="carte" aria-labelledby="t-carte">
+      <div class="carte-grille">
+        <div class="carte-tete">
+          <h2 id="t-carte" data-i18n="carteTitre">La carte</h2>
+          <p class="exemple" id="exemple" data-i18n="exemple">Exemple de carte</p>
+          <p class="carte-intro" data-i18n="carteIntro">Une formule qui change chaque semaine, complétée par des suggestions, le midi comme le soir.</p>
+        </div>
+        <div class="plats">
+          <div class="formule-tete">
+            <h3 data-i18n="semaine">La formule de la semaine</h3>
+            <p data-i18n="semaineNote">Valable midi et soir. Chaque prix s’entend par assiette.</p>
+          </div>
+          <section class="service s-entrees" aria-labelledby="t-entrees">
+            <div class="service-tete"><h4 id="t-entrees" data-i18n="entrees">Entrées</h4><p data-prix="entrees"></p></div>
+            <ul data-liste="formule.entrees.plats"></ul>
+          </section>
+          <figure class="parcelle p-plat1"><img src="images/plat-1.jpg" width="1000" height="1250" loading="lazy" alt="Une entrée au saumon et à la crème sur un biscuit, avec citron vert et fleurs" data-i18n-attr="alt:altPlat1"></figure>
+          <section class="service s-plats" aria-labelledby="t-plats">
+            <div class="service-tete"><h4 id="t-plats" data-i18n="platsTitre">Plats</h4><p data-prix="plats"></p></div>
+            <ul data-liste="formule.plats.plats"></ul>
+          </section>
+          <figure class="parcelle p-plat2"><img src="images/plat-2.jpg" width="1200" height="1500" loading="lazy" alt="Une volaille rôtie et ses légumes, dans une assiette creuse prune" data-i18n-attr="alt:altPlat2"></figure>
+          <section class="service s-desserts" aria-labelledby="t-desserts">
+            <div class="service-tete"><h4 id="t-desserts" data-i18n="desserts">Desserts</h4><p data-prix="desserts"></p></div>
+            <ul data-liste="formule.desserts.plats"></ul>
+          </section>
+          <figure class="parcelle p-plat3"><img src="images/plat-3.jpg" width="1000" height="1250" loading="lazy" alt="Une tartelette aux poires, crème et caramel" data-i18n-attr="alt:altPlat3"></figure>
+          <p class="carte-erreur" id="carte-erreur" hidden data-i18n="carteErreur">La carte ne s’affiche pas pour le moment. Appelez-nous au 06&nbsp;70&nbsp;21&nbsp;44&nbsp;32, nous vous la présenterons.</p>
+          <noscript><p>Pour connaître la carte du moment, appelez le <a href="tel:+33670214432">06 70 21 44 32</a>.</p></noscript>
+        </div>
+        <section class="semaine" aria-labelledby="t-suggestions">
+          <h3 id="t-suggestions" data-i18n="suggestions">Les suggestions du moment</h3>
+          <h4 data-i18n="entrees">Entrées</h4>
+          <ul data-liste="suggestions.entrees"></ul>
+          <h4 data-i18n="platsTitre">Plats</h4>
+          <ul data-liste="suggestions.plats"></ul>
+          <h4 data-i18n="desserts">Desserts</h4>
+          <ul data-liste="suggestions.desserts"></ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="cuisine pente" id="cuisine" aria-labelledby="t-cuisine">
+      <div class="cuisine-grille">
+        <figure class="parcelle p-chef"><img src="images/chef.jpg" width="1000" height="1250" loading="lazy" alt="Le chef du Lieu Dit, souriant, en tablier bordeaux" data-i18n-attr="alt:altChef"></figure>
+        <div class="cuisine-texte">
+          <h2 id="t-cuisine" data-i18n="cuisineTitre">La saison décide, Jérémy&nbsp;Clerget cuisine</h2>
+          <!-- DEMO : supprimer cette ligne une fois le nom du chef confirmé -->
+          <p class="a-confirmer" data-i18n="chefConfirmer">Nom du chef à confirmer</p>
+          <p data-i18n="cuisine1">Le chef travaille des produits locaux, choisis au rythme des saisons. C’est pour cela que le menu ne reste jamais longtemps le même.</p>
+          <p data-i18n="cuisine2">L’esprit est bistronomique&nbsp;: le soin d’une cuisine gastronomique, la simplicité d’un bistrot.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="infos pente" id="infos" aria-labelledby="t-infos">
+      <div class="infos-grille">
+        <h2 id="t-infos" data-i18n="infosTitre">Venir au Lieu&nbsp;Dit</h2>
+        <div class="infos-contact">
+          <address>5 rue Parmentier<br>21000 Dijon</address>
+          <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=5%20rue%20Parmentier%2C%2021000%20Dijon" target="_blank" rel="noopener noreferrer"><span data-i18n="itineraireLong">Itinéraire sur Google Maps</span></a>
+          <p class="tel-intro" data-i18n="telIntro">Pour réserver, appelez-nous</p>
+          <a class="tel" href="tel:+33670214432">06 70 21 44 32</a>
+          <figure class="parcelle p-facade"><img src="images/facade.jpg" width="1080" height="810" loading="lazy" alt="L’entrée du restaurant : le portail, les marches et l’enseigne Le Lieu Dit" data-i18n-attr="alt:altFacade"></figure>
+        </div>
+        <div class="infos-horaires">
+          <h3 data-i18n="horaires">Horaires</h3>
+          <!-- DEMO : supprimer cette ligne une fois les horaires confirmés -->
+          <p class="a-confirmer" data-i18n="horairesConfirmer">Horaires à confirmer</p>
+          <table>
+            <tbody>
+              <tr data-jours="1234"><th scope="row" data-i18n="lunJeu">Lundi au jeudi</th><td data-i18n="hSemaine">12&nbsp;h – 14&nbsp;h<br>19&nbsp;h – 22&nbsp;h</td></tr>
+              <tr data-jours="56"><th scope="row" data-i18n="venSam">Vendredi et samedi</th><td data-i18n="hWeekend">12&nbsp;h – 14&nbsp;h<br>19&nbsp;h – 23&nbsp;h</td></tr>
+              <tr data-jours="0"><th scope="row" data-i18n="dimanche">Dimanche</th><td data-i18n="ferme">Fermé</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="infos-pratique">
+          <h3 data-i18n="pratique">Bon à savoir</h3>
+          <p data-i18n="pratique1">Les enfants ont leur menu, et des chaises hautes sont à disposition.</p>
+          <p data-i18n="pratique2">La carte bancaire est acceptée.</p>
+          <p data-i18n="pratique3">Tout se déguste sur place&nbsp;: ni vente à emporter, ni livraison.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p class="pied-nom">Le Lieu Dit</p>
+    <p>5 rue Parmentier, 21000 Dijon<br><a href="tel:+33670214432">06 70 21 44 32</a></p>
+    <details>
+      <summary data-i18n="mentions">Mentions légales</summary>
+      <!-- À compléter avec le propriétaire avant la mise en ligne officielle -->
+      <p data-i18n="mentionsTexte">À compléter&nbsp;: raison sociale et forme juridique, siège, numéro SIRET, directeur de la publication, hébergeur du site, crédits photo.</p>
+    </details>
+  </footer>
+
+  <nav class="barre" aria-label="Accès rapide" data-i18n-attr="aria-label:barreLabel">
+    <a href="tel:+33670214432">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h3.6l1.7 4.6-2.2 1.6a12 12 0 0 0 6.2 6.2l1.6-2.2 4.6 1.7V19a1.8 1.8 0 0 1-1.9 1.8A15.9 15.9 0 0 1 3.2 5.4 1.8 1.8 0 0 1 5 3.5Z"/></svg>
+      <span data-i18n="appeler">Appeler</span></a>
+    <a href="#carte">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.2C9.8 4.6 6.900 4.200 3.500 4.600v13.600c3.400-.4 6.300 0 8.500 1.600 2.200-1.600 5.100-2 8.500-1.600V4.600C17.100 4.200 14.200 4.600 12 6.200Zm0 0v13.600"/></svg>
+      <span data-i18n="carteCourt">Carte</span></a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=5%20rue%20Parmentier%2C%2021000%20Dijon" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.300 7-11.500A7 7 0 0 0 5 9.500C5 14.700 12 21 12 21Zm0-9a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5Z"/></svg>
+      <span data-i18n="itineraire">Itinéraire</span></a>
+  </nav>
+</body>
+</html>
